@@ -1,0 +1,14 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/trackme",
+      "destination": "https://track-me-sigma.vercel.app/trackme/employee"
+    },
+    {
+      "source": "/trackme/:path*",
+      "destination": "https://track-me-sigma.vercel.app/trackme/:path*"
+    }
+  ]
+}
